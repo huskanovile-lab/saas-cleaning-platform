@@ -1,0 +1,1 @@
+{\n  \"name\": \"saas-cleaning-platform\",\n  \"version\": \"1.0.0\",\n  \"description\": \"A SaaS platform for cleaning services\",\n  \"main\": \"index.js\",\n  \"scripts\": {\n    \"test\": \"echo 'Error: no test specified' && exit 1\"\n  },\n  \"keywords\": [\n    \"cleaning\",\n    \"saas\"\n  ],\n  \"author\": \"Your Name\",\n  \"license\": \"ISC\"\n}
